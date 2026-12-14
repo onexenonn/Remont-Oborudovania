@@ -1,1 +1,0 @@
-# Remont-Oborudovania
